@@ -3,6 +3,6 @@
 from importlib.metadata import PackageNotFoundError, version
 
 try:
-    __version__ = version("themis")
+    __version__ = version("themis-claude")  # PyPI distribution name; the import name stays `themis`
 except PackageNotFoundError:  # running from a source tree that is not installed
-    __version__ = "0.2.2"
+    __version__ = "0.2.3"
