@@ -29,9 +29,13 @@ up and audited (see [Safety model](#safety-model)).
 
 Requires Python 3.12 or newer and macOS (Linux should work; it is not tested).
 
+The package is published on PyPI as `themis-claude` (the name `themis` there belongs to an unrelated project).
+The command and the import name are both `themis`.
+
 ```bash
-# pipx
-pipx install .                      # from a checkout
+uv tool install themis-claude       # or: pipx install themis-claude
+# from a checkout
+pipx install .
 # uv
 uv tool install .                   # from a checkout
 # or run from the source tree
